@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culebrita (Snake)</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="phone">
+        <div class="screen-container">
+            <div class="header">
+                <div class="score-box">
+                    <span class="score-label">Score:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-box">
+                    <span class="score-label">Hi:</span>
+                    <span id="highScore">0</span>
+                </div>
+            </div>
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="game-over" id="gameOverMsg" style="display: none;">
+                GAME OVER<br><br><span class="restart-hint">Toca aquí o ESPACIO para reiniciar</span>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="btn-up" class="d-pad-btn">▲</button>
+            <div class="d-pad-middle">
+                <button id="btn-left" class="d-pad-btn">◀</button>
+                <button id="btn-right" class="d-pad-btn">▶</button>
+            </div>
+            <button id="btn-down" class="d-pad-btn">▼</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
